@@ -1,0 +1,44 @@
+/*1.RESET CSS*/
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*limitação do tamanho de um texto em um espaço pré-definido*/
+}
+/*2.ESTILOS GERAIS PARA PÁGINAS*/
+body{
+    font-family: Georgia, Serif;
+    background-color: #f5f5f5;
+    color: #333;
+
+    display: flex; /* serve para organizar os elementos no CSS de uma só vez (todos) */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /*view hait é o que define o tamanho da tela*/
+    margin: 0;
+}
+.recipe-card {
+    width: 350px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.recipe-image{
+    width: 100%;
+    display: block;
+}
+.recipe-content{
+    padding: 25px;
+}
+.recipe-title{
+    font-size: 1.5rem;
+    color: #4a4a4a;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.recipe-description{
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #666;
+    margin-bottom: 0;
+}
